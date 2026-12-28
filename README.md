@@ -1,1 +1,1 @@
-# dc-fastapi-1
+# dc-fastapi-course
