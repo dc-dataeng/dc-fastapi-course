@@ -1,6 +1,6 @@
 {
     "name": "fastapi-course",
-    "image": "mcr.microsoft.com/devcontainters/python:3.14-trixie",
+    "image": "mcr.microsoft.com/devcontainers/python:3.14-trixie",
     "postCreateCommand": "python -m venv .venv && .venv/bin/pip install --upgrade pip && .venv/bin/pip install -r requirements.txt",
     "forwardPorts": [8000],
     "customizations": {
